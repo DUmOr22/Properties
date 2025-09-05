@@ -1,0 +1,49 @@
+MIT License with Attribution Requirement
+
+Copyright (c) 2025 Daniel Umbarila
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+ATTRIBUTION REQUIREMENT:
+Any use, distribution, or derivative work of this Software must include
+prominent attribution to the original author. This attribution must include:
+
+1. The name "Daniel Umbarila" as the original author
+2. A link to the original repository: https://github.com/DUmOr22/Properties
+3. The following credit statement must be visible in any application,
+   documentation, or derivative work:
+   
+   "Based on Properties Management System by Daniel Umbarila 
+   (https://github.com/DUmOr22/Properties)"
+
+4. If used in commercial applications, the attribution must be clearly
+   visible to end users (e.g., in an "About" section, credits page, or
+   similar location).
+
+5. Any modifications or improvements made to the Software should be
+   clearly documented and distinguished from the original work.
+
+ADDITIONAL TERMS:
+- This software was originally developed as part of a technical assessment
+- The architectural patterns, design decisions, and implementation approach
+  represent the intellectual contribution of Daniel Umbarila
+- Educational and learning purposes are encouraged with proper attribution
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+For questions regarding licensing or attribution, please contact:
+Daniel Umbarila - https://github.com/DUmOr22

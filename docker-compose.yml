@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: ./Properties.API/Dockerfile
+    container_name: properties-api-v1
+    ports:
+      - "5000:8080"
+    depends_on:
+      - mongo-restore
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    networks:
+      - properties-network
+
+  mongodb:
+    image: mongo:8.0.13
+    container_name: mongodb-properties
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: Properties2025
+      MONGO_INITDB_DATABASE: PropertiesDB
+    volumes:
+      - properties_mongodb_data:/data/db
+      - properties_mongodb_config:/data/configdb
+    networks:
+      - properties-network
+
+  mongo-restore:
+    image: mongo:8.0.13
+    container_name: mongo-restore
+    depends_on:
+      - mongodb
+    volumes:
+      - ./mongo-seed:/mongo-seed
+    networks:
+      - properties-network
+    command: >
+      bash -c "
+        sleep 10 &&
+        mongorestore --host mongodb-properties --username admin --password Properties2025 --authenticationDatabase admin --db PropertiesDB /mongo-seed/PropertiesDB
+      "
+    restart: "no"
+
+volumes:
+  properties_mongodb_data:
+  properties_mongodb_config:
+
+networks:
+  properties-network:
+    driver: bridge
